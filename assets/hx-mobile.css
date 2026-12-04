@@ -1,0 +1,118 @@
+/* Phone layout for every page. Everything is scoped to small screens, so desktop is unchanged. */
+.hxm-nav{display:none}
+@media screen and (max-width:760px){
+  html{-webkit-text-size-adjust:100%}
+  html body input:not([type=checkbox]):not([type=radio]),html body select,html body textarea{font-size:16px}
+  html body .container{padding-left:12px;padding-right:12px;min-width:0}
+
+  /* old-style headers: search drops to its own row */
+  html body .site-header .header-inner{flex-wrap:wrap;height:auto;min-height:56px;padding-top:6px;padding-bottom:6px;row-gap:6px;column-gap:8px}
+  html body:not(.hxm-home) .site-header .search{order:20;flex:1 0 100%;max-width:none;margin:0}
+  html body:not(.hxm-home) .site-header .brand{margin-right:auto}
+  html body:not(.hxm-home) .site-header .brand-title,html body:not(.hxm-home) .site-header .brand-divider{display:none}
+  html body:not(.hxm-home) .site-header .user-chip #signOut{padding:0 10px}
+
+  /* page titles, buttons, filters */
+  html body .page-head{align-items:stretch;gap:8px}
+  html body .page-head>div:first-child{flex:1 0 100%}
+  html body .page-head .spacer,html body .dhead>.spacer{display:none}
+  html body .page-head>.btn,html body .dhead>.btn,html body .ed-actions>.btn{flex:1 1 auto;height:40px}
+  html body .ed-actions{width:100%}
+  html body .dhead>select{flex:1 1 100%;height:40px}
+  html body .toolbar-left,html body .toolbar-right{width:100%;min-width:0}
+  html body .seg{max-width:100%;overflow-x:auto;scrollbar-width:none}
+  html body .seg button{flex:none;height:38px}
+  html body .field{flex:1 1 100%;height:42px}
+  html body .field input{width:100%;flex:1}
+  html body .toolbar select.sel{flex:1 1 auto;height:40px;max-width:100%}
+  html body .tabs{position:sticky;top:56px;background:var(--bg);z-index:20;scrollbar-width:none}
+  html body .card{padding-left:12px;padding-right:12px;min-width:0}
+  html body .row>.inp:not(.num):not(.sm),html body .tbar>.inp{flex:1 1 140px;min-width:0}
+  html body .grid2,html body .charts,html body .hxc-g2{grid-template-columns:minmax(0,1fr)}
+  html body .kpis{grid-template-columns:1fr 1fr}
+  html body .add-sku,html body .add-sku input{width:100%}
+  html body .sugg{width:100%;max-width:100%}
+  html body .gate{padding:18px 12px}
+
+  /* data tables become one card per row */
+  html body .tbl-wrap.hxm-wrap,html body .card.hxm-wrap{border:0;background:none;box-shadow:none;max-height:none!important;overflow:visible!important;padding:0}
+  html body table.hxm-cards,html body table.hxm-cards>tbody{display:block;width:100%}
+  html body table.hxm-cards>thead{display:none}
+  html body table.hxm-cards>thead.hxm-keep{display:block}
+  html body table.hxm-cards>thead.hxm-keep>tr{display:flex;gap:6px;overflow-x:auto;padding:0 0 8px;scrollbar-width:none}
+  html body table.hxm-cards>thead.hxm-keep th{position:static;flex:none;border:1px solid var(--line);border-radius:999px;padding:7px 12px;background:var(--surface);text-align:center}
+  html body table.hxm-cards>thead.hxm-keep th:empty{display:none}
+  html body table.hxm-cards>tbody>tr{display:grid;grid-template-columns:1fr 1fr;gap:8px 12px;border:1px solid var(--line);border-radius:12px;background:var(--surface);padding:12px;margin:0 0 10px;position:relative}
+  html body table.hxm-cards>tbody>tr>td{display:block;min-width:0;max-width:none;width:auto;padding:0;border:0;background:none;text-align:left;white-space:normal;overflow-wrap:anywhere;position:static}
+  html body table.hxm-cards>tbody>tr>td[data-label]::before{content:attr(data-label);display:block;font-size:10px;font-weight:700;letter-spacing:.07em;text-transform:uppercase;color:var(--faint);margin-bottom:2px}
+  html body table.hxm-cards>tbody>tr>td.hxm-full{grid-column:1/-1}
+  html body table.hxm-cards>tbody>tr>td.hxm-none{display:none}
+  html body table.hxm-cards>tbody>tr>td .prod{min-width:0}
+  html body table.hxm-cards>tbody>tr>td input.ed,html body table.hxm-cards>tbody>tr>td input.oin,html body table.hxm-cards>tbody>tr>td input.inp{width:100%;max-width:100%;height:38px;text-align:left}
+  html body table.hxm-cards>tbody>tr>td:has(>.rv) input.ed{width:calc(100% - 30px)}
+  html body table.hxm-cards>tbody>tr>td input[type=checkbox]{width:22px;height:22px}
+  html body table.hxm-cards>tbody>tr.grp,html body table.hxm-cards>tbody>tr.sub,html body table.hxm-cards>tbody>tr.empty-row{display:block;border:0;background:none;padding:0}
+  html body table.hxm-cards>tbody>tr.grp>td,html body table.hxm-cards>tbody>tr.sub>td{background:none;padding:6px 2px}
+  html body table.hxm-cards>tbody>tr.empty-row>td{text-align:center;padding:24px 8px}
+  html body table.hxm-cards>tbody>tr.dirty,html body table.hxm-cards>tbody>tr.changed{border-color:var(--lim)}
+  html body table.hxm-cards>tbody>tr.inactive{opacity:.55}
+  html body table.hxm-cards>tbody>tr.dirty>td{background:none}
+  html body .vt-wrap table.hxm-cards .btn,html body table.hxm-cards .hxc-add{min-height:36px;padding-left:14px;padding-right:14px}
+
+  /* margin rules grid stays a grid: swipe sideways, category name stays put */
+  html body .rules td.cat,html body .rules th.l{position:sticky;left:0;background:var(--surface);z-index:1}
+
+  /* dialogs, drawers, quote cart */
+  html body dialog.hxd{width:100vw;max-width:100vw;max-height:94dvh;margin:auto 0 0;border-radius:16px 16px 0 0}
+  html body .hxd-f,html body .editbar{flex-wrap:wrap}
+  html body .side,html body .hxc-dr{width:100vw}
+  html body .hxc-mo{padding:0}
+  html body .hxc-card{max-height:100dvh;height:100dvh;border-radius:0}
+  html body .hxc-card>.hxc-hd{flex-wrap:wrap}
+  html body .hxc-card>.hxc-hd .hxc-note{order:3;flex:1 0 100%}
+  html body .hxc-split{display:block;overflow:auto}
+  html body .hxc-split>div{overflow:auto}
+  html body .hxc-card>.hxc-ft{max-height:34dvh;overflow:auto}
+  html body .hxc-card>.hxc-ft .hxc-row .hxc-b{flex:1 1 40%;min-height:40px}
+  html body .hxc-ft{padding-bottom:calc(12px + env(safe-area-inset-bottom,0px))}
+  html body .hxc-l{grid-template-columns:1fr 60px 92px 28px}
+  html body .hxs-pop{min-width:min(260px,88vw);max-height:70dvh;overflow:auto}
+
+  /* card alignment, product cards, editor panel */
+  .tbl.hxm-cards td.r,.tbl.hxm-cards td.c,.vtable.hxm-cards td.r{text-align:left!important}
+  html body .products.grid .buy-row{grid-template-columns:minmax(0,1fr)}
+  html body .products.grid .buy-row .qty{justify-content:space-between}
+  html body .products.grid .buy-row .qty input{flex:1;min-width:0}
+  html body .products.grid .buy-row .qty button{width:44px}
+  html body .products.grid .buy-row>.btn,html body .products.grid .buy-row>button{width:100%;height:40px;white-space:nowrap}
+  html body .panel>summary{flex-wrap:wrap}
+  html body .panel>summary .hint{order:3;flex:1 0 100%}
+
+  /* bottom bar on the price list */
+  html body.hxm-home{padding-bottom:calc(60px + env(safe-area-inset-bottom,0px))}
+  html body .hxm-nav{display:grid;grid-template-columns:repeat(4,1fr);position:fixed;left:0;right:0;bottom:0;z-index:55;background:var(--surface);border-top:1px solid var(--line);padding-bottom:env(safe-area-inset-bottom,0px)}
+  html body .hxm-nav button{display:grid;justify-items:center;gap:2px;border:0;background:none;color:var(--muted);font:600 11px var(--f,system-ui);padding:8px 0 7px;min-height:56px;cursor:pointer;position:relative}
+  html body .hxm-nav svg{width:21px;height:21px;stroke:currentColor;fill:none;stroke-width:2}
+  html body .hxm-nav button:active{color:var(--red)}
+  html body .hxm-nav b{position:absolute;top:4px;left:calc(50% + 6px);background:var(--red);color:#fff;border-radius:999px;font-size:10px;padding:0 5px;line-height:15px}
+  html body.hxm-home .toast,html body.hxm-home .hxc-toast{bottom:80px}
+}
+
+/* Filters: full-screen sheet on phones, full-height drawer on tablets */
+@media screen and (max-width:1000px){
+  html body .filters{top:0;bottom:0;height:100vh;height:100dvh;max-height:none}
+}
+@media screen and (max-width:760px){
+  html body .filters{inset:0;width:100%;display:flex;flex-direction:column;padding:0 16px;border:0;box-shadow:none;overflow-y:auto;overscroll-behavior:contain;transform:translateY(102%);visibility:hidden;transition:transform .2s,visibility .2s}
+  html body .filters.open{transform:none;visibility:visible;box-shadow:none}
+  html body .filters>*{flex:none}
+  html body .filters .filters-head{position:sticky;top:0;z-index:2;background:var(--surface);margin:0 -16px;padding:calc(10px + env(safe-area-inset-top,0px)) 16px 10px;border-bottom:1px solid var(--line)}
+  html body .filters .filters-head h2{font-size:19px}
+  html body .filters .filter-group:first-of-type{border-top:0}
+  html body .filters .filter-options{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+  html body .filters .filter-options .check{border:1px solid var(--line);border-radius:10px;padding:9px 10px;min-height:46px;margin:0}
+  html body .filters .filter-options .check:has(input:checked){border-color:var(--red);background:var(--red-soft)}
+  html body .filters .filters-foot{margin:auto -16px 0;padding:12px 16px calc(12px + env(safe-area-inset-bottom,0px));border-top:1px solid var(--line);z-index:2}
+  html body .filters .filters-foot .btn{height:48px;font-size:15px}
+  html:has(.filters.open){overflow:hidden}
+}

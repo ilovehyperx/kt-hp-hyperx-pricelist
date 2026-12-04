@@ -36,3 +36,6 @@ Backend: Google Apps Script web app (`apps-script/Code.gs`, deployed from iloveh
 
 Roles: admin · csomgr · sales · csa · cso · hplead · dealer (Allowlist tab).
 Daily updates happen in admin.html or the Sheet. No GitHub needed. After changing `apps-script/Code.gs`: paste into the Apps Script project, Save, Deploy → Manage deployments → Edit → New version.
+
+## Phone view
+Every page adapts to phones through `assets/hx-mobile.css` and `assets/hx-mobile.js`: tables show as cards, and the price list has a bottom bar (Home, Search, Filters, Quote). To put it on a phone's home screen: Safari → Share → Add to Home Screen, or Chrome → ⋮ → Add to Home screen.
