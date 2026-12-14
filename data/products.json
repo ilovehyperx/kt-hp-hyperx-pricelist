@@ -397,7 +397,7 @@
      "label": "Black",
      "sku": "D14ZCAA",
      "srp": 9890,
-     "dp": 6907.11,
+     "dp": 6523,
      "gallery": [
       "assets/products/cloud-alpha-air/k-black-1.webp",
       "assets/products/cloud-alpha-air/k-black-2.webp",
@@ -1208,7 +1208,7 @@
      "label": "Frost",
      "sku": "DH2T0AA",
      "srp": 3200,
-     "dp": 2249.22,
+     "dp": 2124,
      "gallery": [
       "assets/products/solocast-2/u-solocast2-frost.webp"
      ],
@@ -1244,8 +1244,8 @@
     {
      "label": "Black",
      "sku": "C96GRAA",
-     "srp": 5920.000000000002,
-     "dp": 4144.0,
+     "srp": 5591,
+     "dp": 3914,
      "gallery": [
       "assets/products/solocast-2-pro/k-black-1.webp",
       "assets/products/solocast-2-pro/k-black-2.webp",
@@ -1563,7 +1563,7 @@
      "label": "Black",
      "sku": "D9LS1AA",
      "srp": 6590,
-     "dp": 4559.06,
+     "dp": 4306,
      "gallery": [
       "assets/products/haste-3-wl/k-black-1.webp",
       "assets/products/haste-3-wl/k-black-2.webp",
@@ -1600,7 +1600,7 @@
      "label": "Black",
      "sku": "D9LS2AA",
      "srp": 3290,
-     "dp": 2301.93,
+     "dp": 2174,
      "gallery": [
       "assets/products/haste-3/k-black-1.webp",
       "assets/products/haste-3/k-black-2.webp",
@@ -1637,7 +1637,7 @@
      "label": "Black",
      "sku": "D6GJ3AA",
      "srp": 8490,
-     "dp": 5939.95,
+     "dp": 5610,
      "gallery": [
       "assets/products/haste-3-pro-wl/k-black-1.webp",
       "assets/products/haste-3-pro-wl/k-black-2.webp",
